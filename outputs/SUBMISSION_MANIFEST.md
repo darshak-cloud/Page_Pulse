@@ -2,17 +2,17 @@
 
 Your completed task lives in this workspace folder:
 
-`C:\Users\Asus\Documents\Codex\2026-07-24\hello-congratulations-you-have-been-shortlisted`
+`C:\Users\Page_Pulse`
 
 Main files:
 
-- `C:\Users\Asus\Documents\Codex\2026-07-24\hello-congratulations-you-have-been-shortlisted\server.js`
-- `C:\Users\Asus\Documents\Codex\2026-07-24\hello-congratulations-you-have-been-shortlisted\src\report.js`
-- `C:\Users\Asus\Documents\Codex\2026-07-24\hello-congratulations-you-have-been-shortlisted\public\index.html`
-- `C:\Users\Asus\Documents\Codex\2026-07-24\hello-congratulations-you-have-been-shortlisted\public\app.js`
-- `C:\Users\Asus\Documents\Codex\2026-07-24\hello-congratulations-you-have-been-shortlisted\public\styles.css`
-- `C:\Users\Asus\Documents\Codex\2026-07-24\hello-congratulations-you-have-been-shortlisted\test\report.test.js`
-- `C:\Users\Asus\Documents\Codex\2026-07-24\hello-congratulations-you-have-been-shortlisted\README.md`
+- `C:\Users\Page_Pulse\server.js`
+- `C:\Users\Page_Pulse\src\report.js`
+- `C:\Users\Page_Pulse\public\index.html`
+- `C:\Users\Page_Pulse\public\app.js`
+- `C:\Users\Page_Pulse\public\styles.css`
+- `C:\Users\Page_Pulse\test\report.test.js`
+- `C:\Users\Page_Pulse\README.md`
 
 Checks already completed:
 

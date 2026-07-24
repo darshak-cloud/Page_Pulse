@@ -1,0 +1,14 @@
+{
+  "name": "page-pulse",
+  "version": "1.0.0",
+  "description": "A URL audit tool for the Digital Heroes internship task.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

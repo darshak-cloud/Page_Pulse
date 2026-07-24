@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page Pulse</title>
+    <link rel="stylesheet" href="/public/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Digital Heroes Task</p>
+        <h1>Page Pulse</h1>
+        <p class="lede">Audit any URL and get a practical health report in seconds.</p>
+      </section>
+
+      <section class="card">
+        <form id="audit-form" class="form">
+          <label for="url">URL</label>
+          <div class="row">
+            <input id="url" name="url" type="url" placeholder="https://example.com" required />
+            <button type="submit">Run audit</button>
+          </div>
+        </form>
+
+        <div id="status" class="status">Enter a URL to start.</div>
+        <div id="error" class="error" hidden></div>
+
+        <dl id="report" class="report" hidden></dl>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a href="https://digitalheroesco.com" target="_blank" rel="noreferrer">
+        Built for Digital Heroes Training Task
+      </a>
+    </footer>
+
+    <script src="/public/app.js" type="module"></script>
+  </body>
+</html>

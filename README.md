@@ -96,6 +96,10 @@ The tests cover:
 
 I used AI to help brainstorm the structure, tighten the error-handling strategy, and draft the README outline. I then rewrote the implementation and tests myself, adjusted the parsing logic to match the task brief, and verified the code paths by reasoning through the responses and failure modes.
 
+## Live Link
+
+[Live site](https://page-pulse-h83h.onrender.com/)
+
 ## Credit line
 
 The footer in the app includes the required live-build credit:
